@@ -983,7 +983,7 @@ class FeatureLoaderOne(FeatureLoader):
         save_path: Path
             A path to save the downloaded file
         """
-        ephysatlas.data.download_tables(save_path, label=feature, project=project, one=self.one)
+        ephysatlas.data.download_tables(save_path, label=feature, project=project)
 
     def load_dataframe(self, project: str, feature: str, save_path: Path) -> pd.DataFrame:
         """

@@ -808,7 +808,7 @@ class ProbeHandlerONE(ProbeHandler):
         self.one = one or ONE()
         self.spike_collection = spike_collection
         if EPHYS_ATLAS:
-            self.ea_model = ephysatlas.data.get_latest_label(one=self.one, project='ea_active')
+            self.ea_model = ephysatlas.data.get_latest_label(project='ea_active')
         else:
             self.ea_model = None
 
@@ -1038,7 +1038,7 @@ class ProbeHandlerCSV(ProbeHandler):
         self.non_default_config = 'quarter'
         self.selected_config = 'quarter'
         if EPHYS_ATLAS:
-            self.ea_model = ephysatlas.data.get_latest_label(one=self.one, project='ea_active')
+            self.ea_model = ephysatlas.data.get_latest_label(project='ea_active')
         else:
             self.ea_model = None
 
